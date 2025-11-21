@@ -1,0 +1,32 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height:100vh;
+    background-color: #ffcccc;
+    margin:0;
+
+}
+
+.hearts-container {
+    display: flex;
+    gap: 60px;
+}
+
+.heart {
+    position: relative;
+    width: 600px;
+    HEIGHT: 600px;
+    background-color: RED;
+    clip-path: path("M300 90 C420 -60, 600 90, 600 270, C600 480, 300 600, 300 600 C300 600, 0 480, 0 278, C0 90, 180 -60, 300 90 Z");
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.heart-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
